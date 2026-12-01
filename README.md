@@ -25,7 +25,7 @@ We have done mathematics like Hitoshi Kitada: he corrected our book more than 10
 
 [Elementary PDE Theory 5MB.pdf](https://github.com/user-attachments/files/35621232/Elementary.PDE.Theory.5MB.pdf)
 
-[32QandA_English_20261130_2137.pdf](https://github.com/user-attachments/files/35621230/32QandA_English_20261130_2137.pdf)
+[32QandA_English_20261201_0940.pdf](https://github.com/user-attachments/files/35649669/32QandA_English_20261201_0940.pdf)
 
 [Referee Report 43.pdf](https://github.com/user-attachments/files/35566195/Referee.Report.43.pdf)
 
