@@ -28,7 +28,3 @@ We have done mathematics like Hitoshi Kitada: he corrected our book more than 10
 [33QandA_English_20261201_2059.pdf](https://github.com/user-attachments/files/35885462/33QandA_English_20261201_2059.pdf)
 
 [Referee Report 43.pdf](https://github.com/user-attachments/files/35566195/Referee.Report.43.pdf)
-
-[2nd Elementary PDE Theory.pdf](https://github.com/user-attachments/files/30905178/2nd.Elementary.PDE.Theory.pdf)
-
-[∂ˉ u |Ω ＝ f |Ω.pdf](https://github.com/user-attachments/files/31046471/u.f.pdf)
