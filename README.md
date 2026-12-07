@@ -27,6 +27,6 @@ Latest version:
 
 [2nd Elementary PDE Theory.pdf](https://github.com/user-attachments/files/36002430/2nd.Elementary.PDE.Theory.pdf)
 
-https://philarchive.org/rec/OHREAS-12
+https://philarchive.org/rec/OHREAS-13
 
-https://philpapers.org/archive/OHREAS-12.pdf
+https://philpapers.org/archive/OHREAS-13.pdf
