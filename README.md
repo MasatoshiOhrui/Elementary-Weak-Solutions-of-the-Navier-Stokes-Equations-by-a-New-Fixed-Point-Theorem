@@ -21,6 +21,8 @@ Japanese people use X to study hi-level mathematics, and this manuscript has bee
 
 We have done mathematics like Hitoshi Kitada: he corrected our book more than 100 times (https://amzn.asia/d/08gdzZxT).
 
+Latest version: https://philarchive.org/rec/OHREAS-11
+
 [Elementary PDE Theory.pdf](https://github.com/user-attachments/files/35487846/Elementary.PDE.Theory.pdf)
 
 [Elementary PDE Theory 5MB.pdf](https://github.com/user-attachments/files/35885461/Elementary.PDE.Theory.5MB.pdf)
