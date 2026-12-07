@@ -23,6 +23,8 @@ We have done mathematics like Hitoshi Kitada: he corrected our book more than 10
 
 Latest version: 
 
+[Elementary PDE Theory 11MB.pdf](https://github.com/user-attachments/files/36002325/Elementary.PDE.Theory.11MB.pdf)
+
 https://philarchive.org/rec/OHREAS-11
 
 https://philpapers.org/archive/OHREAS-11.pdf
