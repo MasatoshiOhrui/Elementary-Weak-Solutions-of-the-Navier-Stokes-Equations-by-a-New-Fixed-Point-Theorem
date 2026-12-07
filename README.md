@@ -25,6 +25,8 @@ Latest version:
 
 [Elementary PDE Theory 11MB.pdf](https://github.com/user-attachments/files/36002325/Elementary.PDE.Theory.11MB.pdf)
 
+[2nd Elementary PDE Theory.pdf](https://github.com/user-attachments/files/36002430/2nd.Elementary.PDE.Theory.pdf)
+
 https://philarchive.org/rec/OHREAS-11
 
 https://philpapers.org/archive/OHREAS-11.pdf
