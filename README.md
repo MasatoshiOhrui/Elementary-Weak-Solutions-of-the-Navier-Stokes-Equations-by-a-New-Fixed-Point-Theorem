@@ -13,7 +13,7 @@ for any $${\varphi\in\mathcal D_\sigma(\Omega)}$$ because $${\langle PU, \varphi
 
 In our case, if $${f=0}$$ then $${a=0, u=0}$$. There are nonzero $${u}$$ even if $${f=0}$$ in cases of Fujita-Kato or Shibata theory, or Leray-Hopf weak solutions, therefore elementary weak solutions are different from Fujita-Kato or Shibata or Leray-Hopf solutions. Lemma 3.8 holds for a ring $${\mathbb R[Me^{ax_1}\cos(bx_2), Me^{ax_3}\sin(bx_3), Pf]}$$ (for some $${-1\le a\le 1, -1\le b\le 1}$$).
 
-Uniqueness follows without boundary conditions. Smoothness, the energy inequality also follow. Our solutions have extension to $${\mathbb R×\mathbb R^3}$$, and the motions of fluids occurs by an external force and motions by fluids itselves, so our solutions are physically suitable. $${C_0^\infty(\R^3)}$$ is dense in $${W^{m, p}(B_3(0, R))}$$, therefore we have a "boundary condition" .
+Uniqueness follows without boundary conditions. Smoothness, the energy inequality also follow. Our solutions have extension to $${\mathbb R×\mathbb R^3}$$, and the motions of fluids occurs by an external force and motions by fluids itselves, so our solutions are physically suitable. $${C_0^\infty(\mathbb R^3)}$$ is dense in $${W^{m, p}(B_3(0, R))}$$, therefore we have a "boundary condition" .
 
 Our Elementary PDE Theory also can be applied to non-linear heat equation, non-linear Laplace equation, non-linear wave equation, non-linear Schrödinger equation, compressible Navier-Stokes equations and complex Monge-Ampére equation. 
 
