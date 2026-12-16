@@ -1,4 +1,4 @@
-We construct the solutions depend on external forces, not on initial values. Our solutions are unique, smooth, analytic, time global for small initial values. The method is similar to the Banach fixed-point theorem, but we do not assume that the image of domain is contained into the domain itself. Our fixed point theorem can be used to our Navier-Stokes argment even if $${u_n\in S}$$ does not hold.
+We construct the solutions depend on external forces, not on initial values. Our solutions are unique, smooth, analytic, time global for small initial values. The method is similar to the Banach fixed-point theorem, but we do not assume that the image of domain is contained into the domain itself. Our fixed point theorem can be used to our Navier-Stokes argment even if $${u_n\in S}$$ or $${\Phi[S]\subset S}$$ do not hold.
 
 We solve
 
