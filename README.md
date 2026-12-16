@@ -19,6 +19,8 @@ Our Elementary PDE Theory also can be applied to non-linear heat equation, non-l
 
 Japanese people use X to study hi-level mathematics, and this manuscript has been read by Naofumi Mori (@n_mori00), Associate Professor of Mathematical Sciences at Tokyo University of Marine Science and Technology. This paper is presented at Open University of Japan, and has been read and understood by Atsushi Yoshikawa, Emeritus Professor of Mathematical Analysis at Kyushu University. We have done mathematics like Hitoshi Kitada at University of Tokyo. He corrected our book more than 100 times (https://amzn.asia/d/08gdzZxT).
 
+See also supplement pictures on this paper, there are many supplements to proofs.
+
 Latest version:
 
 https://philpapers.org/archive/OHREAS-13.pdf
