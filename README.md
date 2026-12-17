@@ -29,6 +29,8 @@ https://philpapers.org/archive/OHREAS-13.pdf
 
 [41QandA_December_16_2026.pdf](https://github.com/user-attachments/files/36418890/41QandA_December_16_2026.pdf)
 
+[Referee Report.pdf](https://github.com/user-attachments/files/36481204/Referee.Report.pdf)
+
 [2nd Elementary PDE Theory.pdf](https://github.com/user-attachments/files/36002430/2nd.Elementary.PDE.Theory.pdf)
 
 [New_Sobolev_Embedding_Theorem.pdf](https://github.com/user-attachments/files/36192260/New_Sobolev_Embedding_Theorem.pdf)
