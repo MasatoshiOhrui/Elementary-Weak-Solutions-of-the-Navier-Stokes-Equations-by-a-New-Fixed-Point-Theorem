@@ -27,7 +27,7 @@ https://philpapers.org/archive/OHREAS-13.pdf
 
 [Elementary PDE Theory.pdf](https://github.com/user-attachments/files/36518729/Elementary.PDE.Theory.pdf)
 
-[41QandA_December_16_2026.pdf](https://github.com/user-attachments/files/36418890/41QandA_December_16_2026.pdf)
+[41QandA.pdf](https://github.com/user-attachments/files/36522012/41QandA.pdf)
 
 [Referee_Report_20261218.pdf](https://github.com/user-attachments/files/36518876/Referee_Report_20261218.pdf)
 
