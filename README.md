@@ -23,7 +23,7 @@ See also supplement pictures on this paper, there are many supplements to proofs
 
 Latest version:
 
-https://philpapers.org/archive/OHREAS-13.pdf
+https://philpapers.org/archive/OHREAS-14.pdf
 
 [Elementary PDE Theory.pdf](https://github.com/user-attachments/files/36570179/Elementary.PDE.Theory.pdf)
 
