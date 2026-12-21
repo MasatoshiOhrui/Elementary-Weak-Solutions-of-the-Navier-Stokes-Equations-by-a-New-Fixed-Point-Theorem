@@ -23,9 +23,9 @@ See also supplement pictures on this paper, there are many supplements to proofs
 
 Latest version:
 
-https://philpapers.org/archive/OHREAS-14.pdf
+https://philpapers.org/archive/OHREAS-15.pdf
 
-[Elementary PDE Theory.pdf](https://github.com/user-attachments/files/36656752/Elementary.PDE.Theory.pdf)
+[Semi Linear PDE Theory.pdf](https://github.com/user-attachments/files/36659309/Semi.Linear.PDE.Theory.pdf)
 
 [41QandA.pdf](https://github.com/user-attachments/files/36534613/41QandA.pdf)
 
