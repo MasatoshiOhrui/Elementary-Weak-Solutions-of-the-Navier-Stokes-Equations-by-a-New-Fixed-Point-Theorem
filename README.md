@@ -23,9 +23,9 @@ See also supplement pictures on this paper, there are many supplements to proofs
 
 Latest version:
 
-https://philpapers.org/archive/OHREAS-18.pdf
+https://philpapers.org/archive/OHREAS-19.pdf
 
-[Semi Linear PDE Theory.pdf](https://github.com/user-attachments/files/36843018/Semi.Linear.PDE.Theory.pdf)
+[Semi Linear PDE Theory.pdf](https://github.com/user-attachments/files/36872788/Semi.Linear.PDE.Theory.pdf)
 
 [40QandA.pdf](https://github.com/user-attachments/files/36696331/40QandA.pdf)
 
