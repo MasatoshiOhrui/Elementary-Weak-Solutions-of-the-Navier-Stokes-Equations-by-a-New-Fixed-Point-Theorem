@@ -27,7 +27,7 @@ Latest version:
 
 https://philpapers.org/archive/OHREAS-19.pdf
 
-[Semi Linear PDE Theory.pdf](https://github.com/user-attachments/files/36872788/Semi.Linear.PDE.Theory.pdf)
+[Semi-linear PDE Theory.pdf](https://github.com/user-attachments/files/36970409/Semi-linear.PDE.Theory.pdf)
 
 [37QandA.pdf](https://github.com/user-attachments/files/36953087/37QandA.pdf)
 
